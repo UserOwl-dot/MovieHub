@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="gson-2.9.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../GitHub/m1-t25-api/lib/gson-2.9.0.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../GitHub/m1-t25-api/lib" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../GitHub/m1-t25-api/lib" recursive="false" />
+  </library>
+</component>
